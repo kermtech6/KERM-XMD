@@ -4,7 +4,7 @@
   "description": "A WhatsApp bot created using Node.js bro",
   "main": "index.js",
   "engines": {
-    "node": "20.x"
+    "node": "22.x"
   },
   "scripts": {
     "postinstall": "node patch-baileys.js",
@@ -24,7 +24,6 @@
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@google/generative-ai": "0.17.1",
     "@hapi/boom": "^10.0.1",
-    "@mrnima/facebook-downloader": "1.0.0",
     "@saipulanuar/scraper": "3.0.0",
     "@sl-code-lords/esana-news": "1.0.3",
     "@sl-code-lords/image-library": "1.0.0",
