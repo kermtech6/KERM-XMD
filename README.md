@@ -90,8 +90,11 @@
    - `OWNER_NUMBER` (required) — your number, international format without `+`
    - `SUDO` — optional, comma-separated numbers
    - `PREFIX` — optional, default `.`
-   - `DATABASE_URL` or `MONGODB_URL` — optional. Without a database the bot uses local JSON files, which reset on every redeploy. On Railway you can add PostgreSQL in the same project (**+ New → Database → PostgreSQL**) and reference its `DATABASE_URL`.
-   - **Recommended — persistent session:** attach a Railway **Volume** to the bot service (service → **Settings → Volumes → Add Volume**, mount path e.g. `/data`). The bot auto-detects `RAILWAY_VOLUME_MOUNT_PATH` and stores its full WhatsApp auth state (creds + signal keys) there, so redeploys no longer cause "waiting for this message" or slow re-keying. Without a volume, every redeploy restarts from the frozen `SESSION_ID` creds only.
+   - `DATABASE_URL` — **required on Railway for a persistent session** (see below), or `MONGODB_URL` for bot data. Without persistence every redeploy restarts from the frozen `SESSION_ID` creds only and replies show "waiting for this message".
+   - **Persistent session (pick one, required):**
+     - **PostgreSQL (recommended):** project → **+ New → Database → PostgreSQL**, then bot service → **Variables → New Variable** → name `DATABASE_URL`, value `${{Postgres.DATABASE_URL}}` (reference variable; use your Postgres service name if different). The full auth state (creds + signal keys) is mirrored to the `kerm_auth` table. Expected logs: `[SESSION] db auth empty, will seed after connect` first boot, then `[SESSION] auth restored from database (...) persistent=true`.
+     - **Volume:** bot service → **Settings → Volumes → Add Volume**, mount path `/data`. Expected log: `[SESSION] dir=/data/kerm-session persistent=true`.
+     - Still "waiting" after that? The current signal state is incoherent: generate a **fresh SESSION_ID**, replace the variable, redeploy once. A new pairing (same number included) is detected and overrides the old DB/volume state. Old waiting messages never decrypt retroactively.
 3. Do **not** set `PORT` manually, Railway provides it.
 4. Wait for the deployment, check the logs, then test `.menu` on WhatsApp.
 
