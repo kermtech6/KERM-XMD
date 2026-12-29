@@ -91,6 +91,7 @@
    - `SUDO` — optional, comma-separated numbers
    - `PREFIX` — optional, default `.`
    - `DATABASE_URL` or `MONGODB_URL` — optional. Without a database the bot uses local JSON files, which reset on every redeploy. On Railway you can add PostgreSQL in the same project (**+ New → Database → PostgreSQL**) and reference its `DATABASE_URL`.
+   - **Recommended — persistent session:** attach a Railway **Volume** to the bot service (service → **Settings → Volumes → Add Volume**, mount path e.g. `/data`). The bot auto-detects `RAILWAY_VOLUME_MOUNT_PATH` and stores its full WhatsApp auth state (creds + signal keys) there, so redeploys no longer cause "waiting for this message" or slow re-keying. Without a volume, every redeploy restarts from the frozen `SESSION_ID` creds only.
 3. Do **not** set `PORT` manually, Railway provides it.
 4. Wait for the deployment, check the logs, then test `.menu` on WhatsApp.
 

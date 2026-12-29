@@ -15,6 +15,8 @@ global.DATABASE_URL = process.env.DATABASE_URL || "";
 global.timezone = process.env.TZ || process.env.TIME_ZONE || "Africa/Douala";
 global.github = process.env.GITHUB || "https://github.com/kermtech6/KERM-XMD";
 global.gurl = process.env.GURL || "https://whatsapp.com/channel/0029Vafn6hc7DAX3fzsKtn45";
+global.groupUrl = process.env.GROUP_URL || "https://chat.whatsapp.com/BUC9w7dkwqdDX06n3XSpaP";
+global.channelUrl = process.env.CHANNEL_URL || "https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12";
 global.website = process.env.GURL || "https://whatsapp.com/channel/0029Vafn6hc7DAX3fzsKtn45";
 global.THUMB_IMAGE = process.env.THUMB_IMAGE || process.env.IMAGE || "https://files.catbox.moe/gqcoxn.jpeg";
 global.devs = (process.env.DEVS || "").split(/[,;]+/).map((n) => n.replace(/[^0-9]/g, "")).filter(Boolean).join(",");
