@@ -98,6 +98,33 @@
       "user_viewable": true,
       "user_editable": true,
       "rules": "nullable|string"
+    },
+    {
+      "name": "TURSO_DATABASE_URL",
+      "description": "Optional Turso (libSQL) URL libsql://... for durable persistence",
+      "env_variable": "TURSO_DATABASE_URL",
+      "default_value": "",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "nullable|string"
+    },
+    {
+      "name": "TURSO_AUTH_TOKEN",
+      "description": "Turso auth token",
+      "env_variable": "TURSO_AUTH_TOKEN",
+      "default_value": "",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "nullable|string"
+    },
+    {
+      "name": "TURSO_NAMESPACE",
+      "description": "Optional unique name if several bots share one Turso database",
+      "env_variable": "TURSO_NAMESPACE",
+      "default_value": "",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "nullable|string"
     }
   ]
 }

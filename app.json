@@ -1,6 +1,6 @@
 {
   "name": "KERM-XMD",
-  "description": "Simple WhatsApp Bot\ud83e\udd16",
+  "description": "Simple WhatsApp Bot🤖",
   "logo": "https://files.catbox.moe/gqcoxn.jpeg",
   "keywords": [
     "Kg Tech",
@@ -9,9 +9,15 @@
   ],
   "success_url": "/",
   "buildpacks": [
-    { "url": "heroku/nodejs" },
-    { "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest" },
-    { "url": "https://github.com/clhuang/heroku-buildpack-webp-binaries.git" }
+    {
+      "url": "heroku/nodejs"
+    },
+    {
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest"
+    },
+    {
+      "url": "https://github.com/clhuang/heroku-buildpack-webp-binaries.git"
+    }
   ],
   "env": {
     "OWNER_NAME": {
@@ -45,7 +51,7 @@
     "BOT_NAME": {
       "description": " NAME FOR BOT",
       "required": false,
-      "value": "\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7"
+      "value": "𝗞𝗘𝗥𝗠-𝗫𝗠𝗗"
     },
     "TZ": {
       "description": "Put TIME_ZONE according to your location",
@@ -122,7 +128,7 @@
     },
     "PACK_NAME": {
       "description": "Put Sticker Pack_Name.",
-      "value": "*\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7",
+      "value": "*𝗞𝗘𝗥𝗠-𝗫𝗠𝗗",
       "required": false
     },
     "PACK_AUTHER": {
@@ -142,6 +148,21 @@
     },
     "MONGODB_URL": {
       "description": "Optional MongoDB URL, alternative to DATABASE_URL.",
+      "value": "",
+      "required": false
+    },
+    "TURSO_DATABASE_URL": {
+      "description": "Turso (libSQL) database URL, libsql://... (optional, durable persistence for session/settings/economy)",
+      "value": "",
+      "required": false
+    },
+    "TURSO_AUTH_TOKEN": {
+      "description": "Turso auth token for TURSO_DATABASE_URL (optional)",
+      "value": "",
+      "required": false
+    },
+    "TURSO_NAMESPACE": {
+      "description": "Optional: unique name if several bots share one Turso database",
       "value": "",
       "required": false
     }

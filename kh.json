@@ -159,6 +159,21 @@
       "description": "Caption shown under bot media",
       "value": "",
       "required": false
+    },
+    "TURSO_DATABASE_URL": {
+      "description": "Turso (libSQL) database URL libsql://... - durable persistence (session, mode, sudo, economy) across redeploys. Create a free database at turso.tech",
+      "value": "",
+      "required": false
+    },
+    "TURSO_AUTH_TOKEN": {
+      "description": "Turso auth token for your TURSO_DATABASE_URL",
+      "value": "",
+      "required": false
+    },
+    "TURSO_NAMESPACE": {
+      "description": "Optional unique name if several bots share one Turso database",
+      "value": "",
+      "required": false
     }
   }
 }
