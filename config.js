@@ -80,5 +80,8 @@ fs.watchFile(file, () => {
   fs.unwatchFile(file);
   console.log(`Update'${__filename}'`);
   delete require.cache[file];
-  require(file);
+  const _cfg = require(file);
+  // Reloading config resets global.sudo from the raw env SUDO: re-apply
+  // persisted settings so a .delsudo removal is not resurrected.
+  try { require("./lib/kerm-settings").apply(_cfg); } catch {}
 });
