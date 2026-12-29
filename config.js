@@ -18,7 +18,7 @@ global.gurl = process.env.GURL || "https://whatsapp.com/channel/0029VbCgEqc0bIdm
 global.groupUrl = process.env.GROUP_URL || "https://chat.whatsapp.com/BUC9w7dkwqdDX06n3XSpaP";
 global.channelUrl = process.env.CHANNEL_URL || "https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12";
 global.website = process.env.GURL || "https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12";
-global.THUMB_IMAGE = process.env.THUMB_IMAGE || process.env.IMAGE || "https://files.catbox.moe/gqcoxn.jpeg";
+global.THUMB_IMAGE = process.env.THUMB_IMAGE || process.env.IMAGE || "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg";
 global.devs = (process.env.DEVS || "").split(/[,;]+/).map((n) => n.replace(/[^0-9]/g, "")).filter(Boolean).join(",");
 global.sudo = (process.env.SUDO || "").split(/[,;]+/).map((n) => n.replace(/[^0-9]/g, "")).filter(Boolean).join(",");
 global.owner = (process.env.OWNER_NUMBER || "").split(/[,;]+/).map((n) => n.replace(/[^0-9]/g, "")).filter(Boolean).join(",");
@@ -29,7 +29,7 @@ global.warncount = process.env.WARN_COUNT || 3;
 global.disablepm = String(process.env.DISABLE_PM || "false").toLowerCase();
 global.disablegroup = String(process.env.DISABLE_GROUPS || "false").toLowerCase();
 global.MsgsInLog = process.env.MSGS_IN_LOG || "false";
-global.userImages = process.env.USER_IMAGES || "https://files.catbox.moe/gqcoxn.jpeg";
+global.userImages = process.env.USER_IMAGES || "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg";
 global.waPresence = ["available","composing","recording","paused"].includes((process.env.WAPRESENCE || process.env.PRESENCE || "").trim().toLowerCase()) ? (process.env.WAPRESENCE || process.env.PRESENCE).trim().toLowerCase() : "available";
 global.readcmds = process.env.READ_COMMAND || "true";
 global.readmessage = process.env.READ_MESSAGE || "false";

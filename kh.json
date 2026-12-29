@@ -1,7 +1,7 @@
 {
   "bot-name": "KERM-XMD",
   "description": "ᴊᴀᴠᴀsᴄʀɪᴘᴛ ᴡʜᴀᴛsᴀᴘᴘ ʙᴏᴛ ᴄʀᴇᴀᴛᴇᴅ ʙʏ Kɢ ᴛᴇᴄʜ",
-  "logo": "https://files.catbox.moe/gqcoxn.jpeg",
+  "logo": "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg",
   "keywords": [
     "Xmd Bot",
     "Kerm md v2",
@@ -22,7 +22,7 @@
     },
     "USER_IMAGES": {
       "description": "Menu Images",
-      "value": "https://files.catbox.moe/gqcoxn.jpeg",
+      "value": "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg",
       "required": true
     },
     "GOODBYE": {

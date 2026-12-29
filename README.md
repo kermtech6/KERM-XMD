@@ -4,7 +4,7 @@
 ---
 
 <p align="center">
-  <img src="https://files.catbox.moe/gqcoxn.jpeg" alt="Kerm XMD Logo" width="250"/>
+  <img src="https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg" alt="Kerm XMD Logo" width="250"/>
 </p>
 
 ---
