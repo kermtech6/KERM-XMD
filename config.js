@@ -34,6 +34,7 @@ global.waPresence = ["available","composing","recording","paused"].includes((pro
 global.anticall = process.env.ANTICALL || "true";
 global.antidelete = process.env.ANTIDELETE || "true";
 global.delchat = process.env.DELCHAT || "pm";
+global.antispam = process.env.ANTISPAM || "false";
 global.anticallMsg = process.env.ANTICALL_MSG || "";
 global.anticallValues = process.env.ANTICALL_VALUES || "all";
 global.pmpermit = process.env.PMPERMIT || "false";

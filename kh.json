@@ -199,6 +199,11 @@
       "description": "Where antidelete sends deleted messages: pm (default, owner private inbox) or chat (back to the original chat).",
       "value": "pm",
       "required": false
+    },
+    "ANTISPAM": {
+      "description": "Group antispam default (true = warn mode in all groups). Per group: .antispam on|off|warn|kick|delete, persisted in Turso.",
+      "value": "false",
+      "required": false
     }
   }
 }
