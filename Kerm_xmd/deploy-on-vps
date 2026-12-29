@@ -1,16 +1,18 @@
-## Deploy on VPS or PC
-You need git, ffmpeg, curl, Node.js 20 and pm2.
+## Deploy on VPS or PC (Ubuntu/Debian)
+You need git, ffmpeg, imagemagick, webp, curl, Node.js 22 and pm2.
+Recommended: 2 vCPU / 2 GB RAM minimum (the bot loads 200+ plugins).
 
-1. Install git, ffmpeg, curl
+1. Install system packages
    ```bash
-   sudo apt -y update && sudo apt -y upgrade
-   sudo apt -y install git ffmpeg curl
+   sudo apt -y update
+   sudo apt -y install git ffmpeg imagemagick webp curl ca-certificates python3 build-essential libcairo2 libpango-1.0-0 libpangocairo-1.0-0 libjpeg-dev libgif-dev librsvg2-dev
    ```
 
-2. Install Node.js 20
+2. Install Node.js 22 (Node 20 is too old for current dependencies)
    ```bash
-   curl -fsSL https://deb.nodesource.com/setup_20.x | sudo bash -
+   curl -fsSL https://deb.nodesource.com/setup_22.x | sudo bash -
    sudo apt -y install nodejs
+   node -v   # must print v22.x
    ```
 
 3. Install pm2
@@ -22,6 +24,9 @@ You need git, ffmpeg, curl, Node.js 20 and pm2.
    ```bash
    git clone https://github.com/kermtech6/KERM-XMD
    cd KERM-XMD
+   # Some transitive deps resolve to ssh://git@github.com/... ; force HTTPS
+   git config --global url."https://github.com/".insteadOf "ssh://git@github.com/"
+   git config --global --add url."https://github.com/".insteadOf "git@github.com:"
    npm install --legacy-peer-deps
    ```
 
@@ -31,10 +36,28 @@ You need git, ffmpeg, curl, Node.js 20 and pm2.
    nano .env
    ```
    Fill SESSION_ID, OWNER_NUMBER and SUDO with your own values.
-   DATABASE_URL / MONGODB_URL are optional.
+   DATABASE_URL / MONGODB_URL are optional on a VPS.
+   IMPORTANT (persistent session): set SESSION_DIR to a folder OUTSIDE
+   the repo, e.g. SESSION_DIR=/home/$USER/kerm-session
+   The launcher re-downloads the bot base at every start; a session kept
+   inside the repo can be wiped and replies go back to
+   "waiting for this message". With SESSION_DIR outside, the auth state
+   survives restarts and updates, no database needed.
 
-6. Start / stop
+6. Start / stop / logs
    ```bash
-   npm start
+   npm start        # pm2, attached
    npm stop
+   pm2 logs KERM-XMD
+   ```
+
+7. Auto-start on reboot
+   ```bash
+   pm2 startup      # run the command it prints, then:
+   pm2 save
+   ```
+
+8. Update later
+   ```bash
+   cd KERM-XMD && git pull && npm install --legacy-peer-deps && pm2 restart KERM-XMD
    ```

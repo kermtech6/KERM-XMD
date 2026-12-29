@@ -98,6 +98,29 @@
 3. Do **not** set `PORT` manually, Railway provides it.
 4. Wait for the deployment, check the logs, then test `.menu` on WhatsApp.
 
+### ➤ **Deploy on Heroku**
+Use the Heroku button above. `app.json` already declares the Node.js,
+ffmpeg and webp buildpacks and a PostgreSQL addon
+(`heroku-postgresql:essential-0`, paid) whose `DATABASE_URL` keeps the
+WhatsApp session persistent across dyno restarts — without it, replies
+go back to "waiting for this message" after every restart. Fill
+`SESSION_ID`, `OWNER_NUMBER` and `SUDO` in the deploy form; do not set
+`PORT`, Heroku provides it. One `web` dyno only.
+
+### ➤ **Deploy on a VPS**
+Full guide: [`Kerm_xmd/deploy-on-vps`](Kerm_xmd/deploy-on-vps)
+(Ubuntu/Debian, Node.js 22, pm2). Set `SESSION_DIR` to a folder outside
+the repo so the session survives restarts — no database needed.
+
+### ➤ **Deploy on Pterodactyl panel**
+Import [`pterodactyl/egg-kerm-xmd.json`](pterodactyl/egg-kerm-xmd.json)
+in Admin → Nests → Import Egg, create a server from it (2 GB RAM /
+2 GB disk recommended), then set `SESSION_ID`, `OWNER_NUMBER` and
+`SUDO` in the Startup tab. The session is stored in
+`/home/container/session` and survives restarts; the allocated port is
+passed automatically. First start runs `npm install`, so it takes a
+few minutes.
+
 ### ➤ **Other Deployment Methods**
 - [Railway](https://railway.app/new)  
 - [Koyeb](https://app.koyeb.com/auth/signin)  
