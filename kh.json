@@ -204,6 +204,11 @@
       "description": "Group antispam default (true = warn mode in all groups). Per group: .antispam on|off|warn|kick|delete, persisted in Turso.",
       "value": "false",
       "required": false
+    },
+    "IMGBB_API_KEY": {
+      "description": "ImgBB API key for the .url command (free key at api.imgbb.com). Without it, .url falls back to keyless hosts.",
+      "value": "",
+      "required": false
     }
   }
 }

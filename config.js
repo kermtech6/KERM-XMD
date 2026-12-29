@@ -35,6 +35,7 @@ global.anticall = process.env.ANTICALL || "true";
 global.antidelete = process.env.ANTIDELETE || "true";
 global.delchat = process.env.DELCHAT || "pm";
 global.antispam = process.env.ANTISPAM || "false";
+global.imgbbKey = process.env.IMGBB_API_KEY || "";
 global.anticallMsg = process.env.ANTICALL_MSG || "";
 global.anticallValues = process.env.ANTICALL_VALUES || "all";
 global.pmpermit = process.env.PMPERMIT || "false";
@@ -67,6 +68,7 @@ module.exports = {
   errorChat: process.env.ERROR_CHAT || "",
   KOYEB_API: process.env.KOYEB_API || "false",
   REMOVE_BG_KEY: process.env.REMOVE_BG_KEY || "",
+  IMGBB_API_KEY: process.env.IMGBB_API_KEY || "",
   OPENAI_API_KEY: process.env.OPENAI_API_KEY || "",
   HEROKU_API_KEY: process.env.HEROKU_API_KEY || "",
   HEROKU_APP_NAME: process.env.HEROKU_APP_NAME || "",
