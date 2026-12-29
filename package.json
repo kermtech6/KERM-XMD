@@ -35,7 +35,7 @@
     "@tobyg74/tiktok-api-dl": "1.0.13",
     "@vitalets/google-translate-api": "9.2.0",
     "@whiskeysockets/baileys": "6.7.23",
-    "Sachibot-Spotifydl": "git+https://github.com/AlenVelocity/spotifydl-core.git",
+    "Sachibot-Spotifydl": "https://codeload.github.com/AlenVelocity/spotifydl-core/tar.gz/6114130aa2ace2f43206eacc588304b176fd7939",
     "adm-zip": "^0.4.16",
     "anime-character-random": "^1.0.14",
     "api-dylux": "^1.8.6",
