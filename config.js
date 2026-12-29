@@ -17,9 +17,9 @@ global.github = process.env.GITHUB || "https://github.com/kermtech6/KERM-XMD";
 global.gurl = process.env.GURL || "https://whatsapp.com/channel/0029Vafn6hc7DAX3fzsKtn45";
 global.website = process.env.GURL || "https://whatsapp.com/channel/0029Vafn6hc7DAX3fzsKtn45";
 global.THUMB_IMAGE = process.env.THUMB_IMAGE || process.env.IMAGE || "https://files.catbox.moe/gqcoxn.jpeg";
-global.devs = process.env.DEVS || "";
-global.sudo = process.env.SUDO || "";
-global.owner = process.env.OWNER_NUMBER || "";
+global.devs = (process.env.DEVS || "").replace(/[+\s]/g, "");
+global.sudo = (process.env.SUDO || "").replace(/[+\s]/g, "");
+global.owner = (process.env.OWNER_NUMBER || "").replace(/[+\s]/g, "");
 global.style = process.env.STYLE || "3";
 global.gdbye = process.env.GOODBYE || "true";
 global.wlcm = process.env.WELCOME || "true";
@@ -28,7 +28,7 @@ global.disablepm = String(process.env.DISABLE_PM || "false").toLowerCase();
 global.disablegroup = String(process.env.DISABLE_GROUPS || "false").toLowerCase();
 global.MsgsInLog = process.env.MSGS_IN_LOG || "false";
 global.userImages = process.env.USER_IMAGES || "https://files.catbox.moe/gqcoxn.jpeg";
-global.waPresence = process.env.WAPRESENCE || "available";
+global.waPresence = (process.env.WAPRESENCE || "").trim() || "available";
 global.readcmds = process.env.READ_COMMAND || "true";
 global.readmessage = process.env.READ_MESSAGE || "false";
 global.readmessagefrom = process.env.READ_MESSAGE_FROM || "";
@@ -43,7 +43,7 @@ global.scan = "https://xmd-session-id-production.up.railway.app";
 global.SESSION_ID = process.env.SESSION_ID || "";
 module.exports = {
   menu: process.env.MENU || "1",
-  HANDLERS: process.env.PREFIX || ".",
+  HANDLERS: (process.env.PREFIX || ".").trim() || ".",
   BRANCH: process.env.BRANCH || "main",
   VERSION: process.env.VERSION || "2.1.0",
   caption: process.env.CAPTION || "`BRAND PRODUCT OF ☞⌜ KG TECH⌝☜`",
