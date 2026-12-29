@@ -1,6 +1,6 @@
 {
   "name": "KERM-XMD",
-  "description": "Simple WhatsApp Bot\ud83e\udd16",
+  "description": "Simple WhatsApp Bot🤖",
   "logo": "https://files.catbox.moe/gqcoxn.jpeg",
   "keywords": [
     "Kg Tech",
@@ -51,7 +51,7 @@
     "BOT_NAME": {
       "description": " NAME FOR BOT",
       "required": false,
-      "value": "\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7"
+      "value": "𝗞𝗘𝗥𝗠-𝗫𝗠𝗗"
     },
     "TZ": {
       "description": "Put TIME_ZONE according to your location",
@@ -128,7 +128,7 @@
     },
     "PACK_NAME": {
       "description": "Put Sticker Pack_Name.",
-      "value": "*\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7",
+      "value": "*𝗞𝗘𝗥𝗠-𝗫𝗠𝗗",
       "required": false
     },
     "PACK_AUTHER": {
@@ -179,6 +179,16 @@
     "PMPERMIT_VALUES": {
       "description": "Which DM senders PM permit applies to: all (default), or country codes / full numbers separated by commas, e.g. 237,91",
       "value": "all",
+      "required": false
+    },
+    "ANTIDELETE": {
+      "description": "Resend deleted messages to the owner private inbox (true/false). Runtime: .antidelete on|off, persisted in Turso.",
+      "value": "true",
+      "required": false
+    },
+    "DELCHAT": {
+      "description": "Where antidelete sends deleted messages: pm (default, owner private inbox) or chat (back to the original chat).",
+      "value": "pm",
       "required": false
     }
   },
