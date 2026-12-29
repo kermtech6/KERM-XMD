@@ -82,6 +82,18 @@
 <a href='https://kermhosting.site/bot?open=e2e66f16-f082-4c91-93e1-ab74cd6920ed' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/DEPLOY-NOW-h?color=navy&style=for-the-badge&logo=visualstudiocode'/></a></p>
 
 
+
+### ➤ **Deploy on Railway**
+1. [railway.com](https://railway.com) → **New Project** → **Deploy from GitHub repo** → `kermtech6/KERM-XMD`
+2. Open the service → **Variables** and set:
+   - `SESSION_ID` (required) — get it from the session generator above
+   - `OWNER_NUMBER` (required) — your number, international format without `+`
+   - `SUDO` — optional, comma-separated numbers
+   - `PREFIX` — optional, default `.`
+   - `DATABASE_URL` or `MONGODB_URL` — optional. Without a database the bot uses local JSON files, which reset on every redeploy. On Railway you can add PostgreSQL in the same project (**+ New → Database → PostgreSQL**) and reference its `DATABASE_URL`.
+3. Do **not** set `PORT` manually, Railway provides it.
+4. Wait for the deployment, check the logs, then test `.menu` on WhatsApp.
+
 ### ➤ **Other Deployment Methods**
 - [Railway](https://railway.app/new)  
 - [Koyeb](https://app.koyeb.com/auth/signin)  

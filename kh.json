@@ -1,126 +1,139 @@
 {
-    "bot-name": "KERM-XMD",
-    "description": "ᴊᴀᴠᴀsᴄʀɪᴘᴛ ᴡʜᴀᴛsᴀᴘᴘ ʙᴏᴛ ᴄʀᴇᴀᴛᴇᴅ ʙʏ Kɢ ᴛᴇᴄʜ",
-    "logo": "https://files.catbox.moe/gqcoxn.jpeg",
-    "keywords": ["Xmd Bot", "Kerm md v2", "Kgtech"],
-    "documentation-link": "https://xmd-session-id-production.up.railway.app",
-    "owner-verification":"bookmakerp@gmail.com",
-  
-    "env": {
-      "OWNER_NAME": {
-        "description": "Name for Bot Owner",
-        "value": "Kg Tech",
-        "required": true
-      },
-  
-      "WELCOME": {
-        "description": "put 'false' or 'true' to enable & disable WELCOME ",
-        "value": "false",
-        "required": false
-      },
-      "USER_IMAGES": {
-        "description": "Menu Images",
-        "value": "https://files.catbox.moe/gqcoxn.jpeg",
-        "required": true
-      },
-  
-      "GOODBYE": {
-        "description": "put 'false' or 'true' to enable & disable GOODBYE ",
-        "value": "false",
-        "required": false
-      },
-      "MENU": {
-        "description": "choose 1, 2, 3",
-        "value": "1",
-        "required": true
-      },
-      "BOT_NAME": {
-        "description": " Bot Name",
-        "required": true,
-        "value": "𝗞𝗘𝗥𝗠-𝗫𝗠𝗗"
-      },
-      "READ_COMMAND": {
-        "description": " Fill the value true if you want bot to read all commands.",
-        "required": false,
-        "value": "true"
-      },
-      "HEROKU_API_KEY": {
-        "description": "Put Your Heroku Api Key Here",
-        "value": "",
-        "required": false
-      },
-      "HEROKU_APP_NAME": {
-        "description": "Put Your Heroku App Name Here",
-        "value": "",
-        "required": false
-      },
-      "WARN_COUNT": {
-        "description": " Warn count for users to kick/block when warn limit exceed!",
-        "required": false,
-        "value": "3"
-      },
-      "AUTO_SAVE_STATUS": {
-        "description": " Auto save whatsapp status",
-        "required": false,
-        "value": "false"
-      },
-      "WAPRESENCE": {
-        "description": "Fill the value: 'unavailable'(for nothing) | 'available'(for alwaysonline) | 'composing'(for typing) | 'recording' | 'paused' ",
-        "required": false,
-        "value": "unavailable"
-      },
-      "AUTO_READ_STATUS": {
-        "description": "Fill the value true if you want bot view your Statuses.",
-        "required": false,
-        "value": "true"
-      },
-      "MSGS_IN_LOG": {
-        "description": "Fill the value -true- if you want to see Messages in logs.",
-        "required": false,
-        "value": "true"
-      },
-      "READ_MESSAGE": {
-        "description": "Fill the value true if you want bot to read all messages.",
-        "required": false,
-        "value": "false"
-      },
-      "DISABLE_PM": {
-        "description": "Make it 'false' if you wanna run bot in your pm (if MODE is Public)",
-        "value": "false",
-        "required": false
-      },
-      "PREFIX": {
-        "description": "Enter your desired prefix for bot. you can set `all | . | .!*`",
-        "value": ".",
-        "required": true
-      },
-      "OWNER_NUMBER": {
-        "description": "The phone numbers of the users who you want to be admin for the bot (should be in international format without + and multiple numbers must be separated by a comma \",\")",
-        "value": "237659535227",
-        "required": true
-      },
-      "SESSION_ID": {
-        "description": "put your SESSION_ID here.",
-        "value": "",
-        "required": true
-      },
-      "MODE": {
-        "description": "Worktype of your bot. Use public or private, if it is private then only bot number can use it. If public then everyone can use it.",
-        "value": "public",
-        "required": true
-      },
-      "PACK_NAME": {
-        "description": "Put Sticker Pack_Name.",
-        "value": "𝗞𝗘𝗥𝗠-𝗫𝗠𝗗",
-        "required": false
-      },
-      "PACK_AUTHER": {
-        "description": "Put Sticker Author_Name.",
-        "value": "KgTech",
-        "required": false
-    
-        
-      }
+  "bot-name": "KERM-XMD",
+  "description": "\u1d0a\u1d00\u1d20\u1d00s\u1d04\u0280\u026a\u1d18\u1d1b \u1d21\u029c\u1d00\u1d1bs\u1d00\u1d18\u1d18 \u0299\u1d0f\u1d1b \u1d04\u0280\u1d07\u1d00\u1d1b\u1d07\u1d05 \u0299\u028f K\u0262 \u1d1b\u1d07\u1d04\u029c",
+  "logo": "https://files.catbox.moe/gqcoxn.jpeg",
+  "keywords": [
+    "Xmd Bot",
+    "Kerm md v2",
+    "Kgtech"
+  ],
+  "documentation-link": "https://xmd-session-id-production.up.railway.app",
+  "owner-verification": "bookmakerp@gmail.com",
+  "env": {
+    "OWNER_NAME": {
+      "description": "Name for Bot Owner",
+      "value": "Kg Tech",
+      "required": true
+    },
+    "WELCOME": {
+      "description": "put 'false' or 'true' to enable & disable WELCOME ",
+      "value": "false",
+      "required": false
+    },
+    "USER_IMAGES": {
+      "description": "Menu Images",
+      "value": "https://files.catbox.moe/gqcoxn.jpeg",
+      "required": true
+    },
+    "GOODBYE": {
+      "description": "put 'false' or 'true' to enable & disable GOODBYE ",
+      "value": "false",
+      "required": false
+    },
+    "MENU": {
+      "description": "choose 1, 2, 3",
+      "value": "1",
+      "required": true
+    },
+    "BOT_NAME": {
+      "description": " Bot Name",
+      "required": true,
+      "value": "\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7"
+    },
+    "READ_COMMAND": {
+      "description": " Fill the value true if you want bot to read all commands.",
+      "required": false,
+      "value": "true"
+    },
+    "HEROKU_API_KEY": {
+      "description": "Put Your Heroku Api Key Here",
+      "value": "",
+      "required": false
+    },
+    "HEROKU_APP_NAME": {
+      "description": "Put Your Heroku App Name Here",
+      "value": "",
+      "required": false
+    },
+    "WARN_COUNT": {
+      "description": " Warn count for users to kick/block when warn limit exceed!",
+      "required": false,
+      "value": "3"
+    },
+    "AUTO_SAVE_STATUS": {
+      "description": " Auto save whatsapp status",
+      "required": false,
+      "value": "false"
+    },
+    "WAPRESENCE": {
+      "description": "Fill the value: 'unavailable'(for nothing) | 'available'(for alwaysonline) | 'composing'(for typing) | 'recording' | 'paused' ",
+      "required": false,
+      "value": "unavailable"
+    },
+    "AUTO_READ_STATUS": {
+      "description": "Fill the value true if you want bot view your Statuses.",
+      "required": false,
+      "value": "true"
+    },
+    "MSGS_IN_LOG": {
+      "description": "Fill the value -true- if you want to see Messages in logs.",
+      "required": false,
+      "value": "true"
+    },
+    "READ_MESSAGE": {
+      "description": "Fill the value true if you want bot to read all messages.",
+      "required": false,
+      "value": "false"
+    },
+    "DISABLE_PM": {
+      "description": "Make it 'false' if you wanna run bot in your pm (if MODE is Public)",
+      "value": "false",
+      "required": false
+    },
+    "PREFIX": {
+      "description": "Enter your desired prefix for bot. you can set `all | . | .!*`",
+      "value": ".",
+      "required": true
+    },
+    "OWNER_NUMBER": {
+      "description": "The phone numbers of the users who you want to be admin for the bot (should be in international format without + and multiple numbers must be separated by a comma \",\")",
+      "value": "",
+      "required": true
+    },
+    "SESSION_ID": {
+      "description": "put your SESSION_ID here.",
+      "value": "",
+      "required": true
+    },
+    "MODE": {
+      "description": "Worktype of your bot. Use public or private, if it is private then only bot number can use it. If public then everyone can use it.",
+      "value": "public",
+      "required": true
+    },
+    "PACK_NAME": {
+      "description": "Put Sticker Pack_Name.",
+      "value": "\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7",
+      "required": false
+    },
+    "PACK_AUTHER": {
+      "description": "Put Sticker Author_Name.",
+      "value": "KgTech",
+      "required": false
+    },
+    "SUDO": {
+      "description": "Sudo numbers, international format without +, separated by commas",
+      "value": "",
+      "required": false
+    },
+    "DATABASE_URL": {
+      "description": "Optional PostgreSQL URL. Without it the bot uses local JSON files (not persistent on redeploy).",
+      "value": "",
+      "required": false
+    },
+    "MONGODB_URL": {
+      "description": "Optional MongoDB URL, alternative to DATABASE_URL.",
+      "value": "",
+      "required": false
     }
-  
   }
+}
