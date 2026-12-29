@@ -165,6 +165,16 @@
       "description": "Optional: unique name if several bots share one Turso database",
       "value": "",
       "required": false
+    },
+    "ANTICALL": {
+      "description": "Reject incoming WhatsApp calls automatically (true/false). Owner/sudo calls are never rejected. Also changeable with .anticall on/off",
+      "value": "true",
+      "required": false
+    },
+    "ANTICALL_MSG": {
+      "description": "Optional message sent to a rejected caller (max once per hour per caller). Empty = default message",
+      "value": "",
+      "required": false
     }
   },
   "formation": {
