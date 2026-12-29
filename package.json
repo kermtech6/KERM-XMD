@@ -47,7 +47,7 @@
     "bing-translate-api": "4.0.2",
     "btch-downloader": "2.3.1-alpha",
     "buffer-url": "1.0.0",
-    "canvas": "^2.11.2",
+    "canvas": "^3.2.5",
     "cc-suite": "1.0.5",
     "chart.js": "^4.4.0",
     "chatgpt-scraper": "^1.0.1",

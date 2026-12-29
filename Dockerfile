@@ -1,5 +1,5 @@
 FROM node:22-bookworm-slim
-RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg imagemagick webp git ca-certificates python3 make g++ && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg imagemagick webp git ca-certificates python3 make g++ libcairo2 libpango-1.0-0 libpangocairo-1.0-0 libjpeg62-turbo libgif7 librsvg2-2 && rm -rf /var/lib/apt/lists/*
 # Transitive git deps (e.g. Baileys libsignal-node) resolve to ssh://git@github.com/... ;
 # rewrite to public HTTPS so npm install needs no ssh in the slim image.
 RUN git config --global url."https://github.com/".insteadOf "ssh://git@github.com/" \
