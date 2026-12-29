@@ -45,6 +45,9 @@ global.scan = "https://xmd-session-id-production.up.railway.app";
 global.SESSION_ID = process.env.SESSION_ID || "";
 module.exports = {
   menu: process.env.MENU || "1",
+  // Menu image, managed here (USER_IMAGES, comma-separated for rotation).
+  // This is the image shown above .menu -- not a thumbnail.
+  menuImage: process.env.USER_IMAGES || process.env.IMAGE || global.userImages,
   HANDLERS: (process.env.PREFIX || ".").trim() || ".",
   BRANCH: process.env.BRANCH || "main",
   VERSION: process.env.VERSION || "2.1.0",
