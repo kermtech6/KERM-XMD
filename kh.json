@@ -209,6 +209,11 @@
       "description": "ImgBB API key for the .url command (free key at api.imgbb.com). Without it, .url falls back to keyless hosts.",
       "value": "",
       "required": false
+    },
+    "KERM_API_KEY": {
+      "description": "Kerm API key (https://kerm-api.vercel.app) for AI/download/search commands. Empty = public free key (50 credits/day).",
+      "value": "",
+      "required": false
     }
   }
 }

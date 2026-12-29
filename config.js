@@ -36,6 +36,7 @@ global.antidelete = process.env.ANTIDELETE || "true";
 global.delchat = process.env.DELCHAT || "pm";
 global.antispam = process.env.ANTISPAM || "false";
 global.imgbbKey = process.env.IMGBB_API_KEY || "";
+global.kermApiKey = process.env.KERM_API_KEY || "";
 global.anticallMsg = process.env.ANTICALL_MSG || "";
 global.anticallValues = process.env.ANTICALL_VALUES || "all";
 global.pmpermit = process.env.PMPERMIT || "false";
