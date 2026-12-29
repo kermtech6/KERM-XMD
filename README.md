@@ -90,9 +90,9 @@
    - `OWNER_NUMBER` (required) — your number, international format without `+`
    - `SUDO` — optional, comma-separated numbers
    - `PREFIX` — optional, default `.`
-   - `DATABASE_URL` — **required on Railway for a persistent session** (see below), or `MONGODB_URL` for bot data. Without persistence every redeploy restarts from the frozen `SESSION_ID` creds only and replies show "waiting for this message".
+   - `TURSO_DATABASE_URL` + `TURSO_AUTH_TOKEN` — **required on Railway for a persistent session** (see below). Without persistence every redeploy restarts from the frozen `SESSION_ID` creds only and replies show "waiting for this message".
    - **Persistent session (pick one, required):**
-     - **PostgreSQL (recommended):** project → **+ New → Database → PostgreSQL**, then bot service → **Variables → New Variable** → name `DATABASE_URL`, value `${{Postgres.DATABASE_URL}}` (reference variable; use your Postgres service name if different). The full auth state (creds + signal keys) is mirrored to the `kerm_auth` table. Expected logs: `[SESSION] db auth empty, will seed after connect` first boot, then `[SESSION] auth restored from database (...) persistent=true`.
+     - **Turso (recommended, free):** create a database at turso.tech, then bot service → **Variables** → add `TURSO_DATABASE_URL` (libsql://...) and `TURSO_AUTH_TOKEN`. The full auth state (creds + signal keys), settings, sudo and economy are mirrored to Turso. Expected logs: `[TURSO] connected ... persistent=true`, then `[SESSION] auth restored from Turso (...) persistent=true`.
      - **Volume:** bot service → **Settings → Volumes → Add Volume**, mount path `/data`. Expected log: `[SESSION] dir=/data/kerm-session persistent=true`.
      - Still "waiting" after that? The current signal state is incoherent: generate a **fresh SESSION_ID**, replace the variable, redeploy once. A new pairing (same number included) is detected and overrides the old DB/volume state. Old waiting messages never decrypt retroactively.
 3. Do **not** set `PORT` manually, Railway provides it.
@@ -100,11 +100,11 @@
 
 ### ➤ **Deploy on Heroku**
 Use the Heroku button above. `app.json` already declares the Node.js,
-ffmpeg and webp buildpacks and a PostgreSQL addon
-(`heroku-postgresql:essential-0`, paid) whose `DATABASE_URL` keeps the
-WhatsApp session persistent across dyno restarts — without it, replies
-go back to "waiting for this message" after every restart. Fill
-`SESSION_ID`, `OWNER_NUMBER` and `SUDO` in the deploy form; do not set
+ffmpeg and webp buildpacks. Set `TURSO_DATABASE_URL` and
+`TURSO_AUTH_TOKEN` (free database at turso.tech) to keep the WhatsApp
+session persistent across dyno restarts — without Turso, replies go
+back to "waiting for this message" after every restart. Fill
+`SESSION_ID`, `OWNER_NUMBER`, `SUDO` and the Turso variables in the deploy form; do not set
 `PORT`, Heroku provides it. One `web` dyno only.
 
 ### ➤ **Deploy on a VPS**

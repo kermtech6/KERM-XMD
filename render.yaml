@@ -17,9 +17,9 @@ services:
         required: true
       - key: SUDO
         sync: false
-      - key: DATABASE_URL
+      - key: TURSO_DATABASE_URL
         sync: false
-      - key: MONGODB_URL
+      - key: TURSO_AUTH_TOKEN
         sync: false
       - key: PREFIX
         value: "."

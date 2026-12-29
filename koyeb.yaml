@@ -14,6 +14,8 @@ env:
   MODE: public
   AUTO_READ_STATUS: "true"
   WAPRESENCE: available
+  TURSO_DATABASE_URL: ""
+  TURSO_AUTH_TOKEN: ""
 regions:
   - fra
 scalings:

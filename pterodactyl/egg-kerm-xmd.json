@@ -82,24 +82,6 @@
       "rules": "required|string"
     },
     {
-      "name": "DATABASE_URL",
-      "description": "Optional PostgreSQL URL (not needed if SESSION_DIR persists)",
-      "env_variable": "DATABASE_URL",
-      "default_value": "",
-      "user_viewable": true,
-      "user_editable": true,
-      "rules": "nullable|string"
-    },
-    {
-      "name": "MONGODB_URL",
-      "description": "Optional MongoDB URL for bot data",
-      "env_variable": "MONGODB_URL",
-      "default_value": "",
-      "user_viewable": true,
-      "user_editable": true,
-      "rules": "nullable|string"
-    },
-    {
       "name": "TURSO_DATABASE_URL",
       "description": "Optional Turso (libSQL) URL libsql://... for durable persistence",
       "env_variable": "TURSO_DATABASE_URL",

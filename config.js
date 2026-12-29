@@ -8,10 +8,8 @@ global.port = process.env.PORT;
 global.appUrl = process.env.APP_URL || "";
 global.email = process.env.OWNER_EMAIL || "";
 global.location = "Douala, Cameroun";
-global.mongodb = process.env.MONGODB_URL || "";
 global.allowJids = process.env.ALLOW_JID || "null";
 global.blockJids = process.env.BLOCK_JID || "null";
-global.DATABASE_URL = process.env.DATABASE_URL || "";
 global.tursoUrl = process.env.TURSO_DATABASE_URL || "";
 global.tursoToken = process.env.TURSO_AUTH_TOKEN || "";
 global.timezone = process.env.TZ || process.env.TIME_ZONE || "Africa/Douala";
@@ -35,6 +33,9 @@ global.userImages = process.env.USER_IMAGES || "https://i.ibb.co/XZj5J5b1/Lord-K
 global.waPresence = ["available","composing","recording","paused"].includes((process.env.WAPRESENCE || process.env.PRESENCE || "").trim().toLowerCase()) ? (process.env.WAPRESENCE || process.env.PRESENCE).trim().toLowerCase() : "available";
 global.anticall = process.env.ANTICALL || "true";
 global.anticallMsg = process.env.ANTICALL_MSG || "";
+global.anticallValues = process.env.ANTICALL_VALUES || "all";
+global.pmpermit = process.env.PMPERMIT || "false";
+global.pmpermitValues = process.env.PMPERMIT_VALUES || "all";
 global.readcmds = process.env.READ_COMMAND || "true";
 global.readmessage = process.env.READ_MESSAGE || "false";
 global.readmessagefrom = process.env.READ_MESSAGE_FROM || "";
@@ -74,7 +75,6 @@ module.exports = {
   LANG: (process.env.THEME || "KERM").toUpperCase(),
 };
 global.rank = "updated";
-global.isMongodb = false;
 let file = require.resolve(__filename);
 fs.watchFile(file, () => {
   fs.unwatchFile(file);

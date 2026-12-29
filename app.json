@@ -1,6 +1,6 @@
 {
   "name": "KERM-XMD",
-  "description": "Simple WhatsApp Bot🤖",
+  "description": "Simple WhatsApp Bot\ud83e\udd16",
   "logo": "https://files.catbox.moe/gqcoxn.jpeg",
   "keywords": [
     "Kg Tech",
@@ -51,7 +51,7 @@
     "BOT_NAME": {
       "description": " NAME FOR BOT",
       "required": false,
-      "value": "𝗞𝗘𝗥𝗠-𝗫𝗠𝗗"
+      "value": "\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7"
     },
     "TZ": {
       "description": "Put TIME_ZONE according to your location",
@@ -128,7 +128,7 @@
     },
     "PACK_NAME": {
       "description": "Put Sticker Pack_Name.",
-      "value": "*𝗞𝗘𝗥𝗠-𝗫𝗠𝗗",
+      "value": "*\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7",
       "required": false
     },
     "PACK_AUTHER": {
@@ -138,16 +138,6 @@
     },
     "SUDO": {
       "description": "Sudo numbers, international format without +, separated by commas",
-      "value": "",
-      "required": false
-    },
-    "DATABASE_URL": {
-      "description": "Optional PostgreSQL URL. Without it the bot uses local JSON files (not persistent on redeploy).",
-      "value": "",
-      "required": false
-    },
-    "MONGODB_URL": {
-      "description": "Optional MongoDB URL, alternative to DATABASE_URL.",
       "value": "",
       "required": false
     },
@@ -175,6 +165,21 @@
       "description": "Optional message sent to a rejected caller (max once per hour per caller). Empty = default message",
       "value": "",
       "required": false
+    },
+    "ANTICALL_VALUES": {
+      "description": "Which callers anticall rejects: all (default), or country codes / full numbers separated by commas, e.g. 237,91. Owner/sudo are never rejected. Also changeable with .anticall on|<values>",
+      "value": "all",
+      "required": false
+    },
+    "PMPERMIT": {
+      "description": "PM permit: warn/block unapproved private-message senders (true/false). Also changeable with .pmpermit on/off",
+      "value": "false",
+      "required": false
+    },
+    "PMPERMIT_VALUES": {
+      "description": "Which DM senders PM permit applies to: all (default), or country codes / full numbers separated by commas, e.g. 237,91",
+      "value": "all",
+      "required": false
     }
   },
   "formation": {
@@ -182,10 +187,5 @@
       "quantity": 1,
       "size": "basic"
     }
-  },
-  "addons": [
-    {
-      "plan": "heroku-postgresql:essential-0"
-    }
-  ]
+  }
 }

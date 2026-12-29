@@ -36,7 +36,7 @@ Recommended: 2 vCPU / 2 GB RAM minimum (the bot loads 200+ plugins).
    nano .env
    ```
    Fill SESSION_ID, OWNER_NUMBER and SUDO with your own values.
-   DATABASE_URL / MONGODB_URL are optional on a VPS.
+   TURSO_DATABASE_URL / TURSO_AUTH_TOKEN are optional on a VPS.
    IMPORTANT (persistent session): set SESSION_DIR to a folder OUTSIDE
    the repo, e.g. SESSION_DIR=/home/$USER/kerm-session
    The launcher re-downloads the bot base at every start; a session kept

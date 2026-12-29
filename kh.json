@@ -1,6 +1,6 @@
 {
   "bot-name": "KERM-XMD",
-  "description": "ᴊᴀᴠᴀsᴄʀɪᴘᴛ ᴡʜᴀᴛsᴀᴘᴘ ʙᴏᴛ ᴄʀᴇᴀᴛᴇᴅ ʙʏ Kɢ ᴛᴇᴄʜ",
+  "description": "\u1d0a\u1d00\u1d20\u1d00s\u1d04\u0280\u026a\u1d18\u1d1b \u1d21\u029c\u1d00\u1d1bs\u1d00\u1d18\u1d18 \u0299\u1d0f\u1d1b \u1d04\u0280\u1d07\u1d00\u1d1b\u1d07\u1d05 \u0299\u028f K\u0262 \u1d1b\u1d07\u1d04\u029c",
   "logo": "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg",
   "keywords": [
     "Xmd Bot",
@@ -38,7 +38,7 @@
     "BOT_NAME": {
       "description": " Bot Name",
       "required": true,
-      "value": "𝗞𝗘𝗥𝗠-𝗫𝗠𝗗"
+      "value": "\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7"
     },
     "READ_COMMAND": {
       "description": " Fill the value true if you want bot to read all commands.",
@@ -112,7 +112,7 @@
     },
     "PACK_NAME": {
       "description": "Put Sticker Pack_Name.",
-      "value": "𝗞𝗘𝗥𝗠-𝗫𝗠𝗗",
+      "value": "\ud835\uddde\ud835\uddd8\ud835\udde5\ud835\udde0-\ud835\uddeb\ud835\udde0\ud835\uddd7",
       "required": false
     },
     "PACK_AUTHER": {
@@ -122,16 +122,6 @@
     },
     "SUDO": {
       "description": "Sudo numbers, international format without +, separated by commas",
-      "value": "",
-      "required": false
-    },
-    "DATABASE_URL": {
-      "description": "Optional PostgreSQL URL. Without it the bot uses local JSON files (not persistent on redeploy).",
-      "value": "",
-      "required": false
-    },
-    "MONGODB_URL": {
-      "description": "Optional MongoDB URL, alternative to DATABASE_URL.",
       "value": "",
       "required": false
     },
@@ -183,6 +173,21 @@
     "ANTICALL_MSG": {
       "description": "Optional message sent to a rejected caller (max once per hour per caller). Empty = default message",
       "value": "",
+      "required": false
+    },
+    "ANTICALL_VALUES": {
+      "description": "Which callers anticall rejects: all (default), or country codes / full numbers separated by commas, e.g. 237,91. Owner/sudo are never rejected. Also changeable with .anticall on|<values>",
+      "value": "all",
+      "required": false
+    },
+    "PMPERMIT": {
+      "description": "PM permit: warn/block unapproved private-message senders (true/false). Also changeable with .pmpermit on/off",
+      "value": "false",
+      "required": false
+    },
+    "PMPERMIT_VALUES": {
+      "description": "Which DM senders PM permit applies to: all (default), or country codes / full numbers separated by commas, e.g. 237,91",
+      "value": "all",
       "required": false
     }
   }
