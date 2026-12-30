@@ -8,7 +8,7 @@
 
 **KERM-MD V2 — faster, smarter, and deployable everywhere in minutes.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF4500&center=true&vCenter=true&width=520&lines=Welcome+to+KERM+XMD;The+most+powerful+WhatsApp+Bot!;Deploy+on+Railway%2C+Koyeb%2C+Heroku+%26+more;Developed+by+KGTECH" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF4500&center=true&vCenter=true&width=520&lines=Welcome+to+KERM+XMD;The+most+powerful+WhatsApp+Bot!;Deploy+on+KermHosting%2C+Railway%2C+Koyeb+%26+more;Developed+by+KGTECH" alt="Typing SVG"/>
 
 <br/>
 
@@ -25,9 +25,14 @@
 <a href="https://railway.com"><img title="Railway" src="https://img.shields.io/badge/Railway-Deploy-0B0D0E?style=flat-square&logo=railway&logoColor=white"/></a>
 <a href="https://www.koyeb.com"><img title="Koyeb" src="https://img.shields.io/badge/Koyeb-Deploy-121212?style=flat-square&logo=koyeb&logoColor=white"/></a>
 <a href="https://www.heroku.com"><img title="Heroku" src="https://img.shields.io/badge/Heroku-Deploy-430098?style=flat-square&logo=heroku&logoColor=white"/></a>
-<a href="https://kermhosting.site"><img title="KermHosting" src="https://img.shields.io/badge/KermHosting-Deploy-7C3AED?style=flat-square&logo=cloud&logoColor=white"/></a>
+<a href="https://kermhosting.site/bot/kerm-xmd"><img title="KermHosting" src="assets/kermhosting-logo.svg" width="20" height="20" align="middle" alt="KermHosting logo"/> <img title="Deploy on KermHosting" src="https://img.shields.io/badge/KermHosting-Deploy-2563EB?style=flat-square" align="middle"/></a>
 <a href="Kerm_xmd/deploy-on-vps"><img title="VPS" src="https://img.shields.io/badge/VPS-Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/></a>
 <a href="pterodactyl/egg-kerm-xmd.json"><img title="Pterodactyl" src="https://img.shields.io/badge/Pterodactyl-Panel-0E7490?style=flat-square&logo=pterodactyl&logoColor=white"/></a>
+
+<br/><br/>
+
+<a href="https://kermhosting.site/bot/kerm-xmd"><img src="assets/deploy-kermhosting.svg" alt="Deploy KERM XMD on KermHosting" width="300"/></a>
+<a href="https://kermhosting.site/register?ref=KERM-RAYAN"><img src="assets/signup-kermhosting.svg" alt="Sign up on KermHosting" width="300"/></a>
 
 <br/><br/>
 
@@ -107,12 +112,12 @@ Open the official session generator and pair your WhatsApp number
 
 | Platform | Method | Best for | Guide |
 |:---|:---|:---|:---|
-| <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white"/> | Deploy from GitHub repo | Beginners, fast setup | [Railway ↓](#-railway) |
-| <img src="https://img.shields.io/badge/Koyeb-121212?style=flat-square&logo=koyeb&logoColor=white"/> | One-click deploy button | Free instance, Docker build | [Koyeb ↓](#-koyeb) |
-| <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white"/> | One-click deploy button | Classic PaaS deployment | [Heroku ↓](#-heroku) |
-| <img src="https://img.shields.io/badge/KermHosting-7C3AED?style=flat-square&logo=cloud&logoColor=white"/> | One-click bot hosting | Pay in FCFA, made for KERM bots | [KermHosting ↓](#-kermhosting) |
-| <img src="https://img.shields.io/badge/VPS-FCC624?style=flat-square&logo=linux&logoColor=black"/> | Clone + pm2 on Ubuntu/Debian | Full control, best performance | [VPS ↓](#-vps--pc) |
-| <img src="https://img.shields.io/badge/Pterodactyl-0E7490?style=flat-square&logo=pterodactyl&logoColor=white"/> | Import the egg, create a server | Hosting panels | [Pterodactyl ↓](#-pterodactyl-panel) |
+| <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white"/> | Deploy from GitHub repo | Beginners, fast setup | [Railway ↓](#railway) |
+| <img src="https://img.shields.io/badge/Koyeb-121212?style=flat-square&logo=koyeb&logoColor=white"/> | One-click deploy button | Free instance, Docker build | [Koyeb ↓](#koyeb) |
+| <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white"/> | One-click deploy button | Classic PaaS deployment | [Heroku ↓](#heroku) |
+| <a href="https://kermhosting.site/bot/kerm-xmd"><img src="assets/kermhosting-logo.svg" width="20" height="20" align="middle" alt="KermHosting logo"/> <img src="https://img.shields.io/badge/KermHosting-2563EB?style=flat-square" align="middle" alt="KermHosting"/></a> | One-click bot hosting | Official hosting, made for KERM bots | [KermHosting ↓](#kermhosting) |
+| <img src="https://img.shields.io/badge/VPS-FCC624?style=flat-square&logo=linux&logoColor=black"/> | Clone + pm2 on Ubuntu/Debian | Full control, best performance | [VPS ↓](#vps--pc) |
+| <img src="https://img.shields.io/badge/Pterodactyl-0E7490?style=flat-square&logo=pterodactyl&logoColor=white"/> | Import the egg, create a server | Hosting panels | [Pterodactyl ↓](#pterodactyl-panel) |
 
 > 💡 Full step-by-step for every platform is also on the session site:
 > **[Deploy guide](https://xmd-session-id-production-a04ae0fd.up.railway.app/deploy)**
@@ -143,17 +148,22 @@ Click the button, fill in your `SESSION_ID` in the form, and deploy.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new-app?template=https://github.com/kermtech6/KERM-XMD)
 
-### KermHosting
+### <img src="assets/kermhosting-logo.svg" width="28" height="28" align="middle" alt="KermHosting logo"/> KermHosting
 
-The official hosting for KERM bots — pay easily in **FCFA**, deploy in one click:
+<div align="center">
 
-1. Create your account:
+<img src="assets/kermhosting-logo.svg" alt="KermHosting" width="72"/>
 
-   <a href="https://kermhosting.site/register?ref=KERM-RAYAN" target="_blank"><img alt="Create account" src="https://img.shields.io/badge/CREATE-ACCOUNT-1E3A8A?style=for-the-badge&logo=cloud&logoColor=white"/></a>
+**KermHosting — the official hosting for KERM bots.**<br/>
+Create your account, open the KERM XMD page, paste your `SESSION_ID`, deploy. ✅
 
-2. Deploy KERM XMD and paste your `SESSION_ID`:
+<a href="https://kermhosting.site/register?ref=KERM-RAYAN"><img src="assets/signup-kermhosting.svg" alt="Sign up on KermHosting" width="320"/></a>
+<a href="https://kermhosting.site/bot/kerm-xmd"><img src="assets/deploy-kermhosting.svg" alt="Deploy KERM XMD on KermHosting" width="320"/></a>
 
-   <a href="https://kermhosting.site/bot?open=e2e66f16-f082-4c91-93e1-ab74cd6920ed" target="_blank"><img alt="Deploy now" src="https://img.shields.io/badge/DEPLOY-NOW-7C3AED?style=for-the-badge&logo=rocket&logoColor=white"/></a>
+</div>
+
+1. **Sign up** on KermHosting: **[kermhosting.site/register?ref=KERM-RAYAN](https://kermhosting.site/register?ref=KERM-RAYAN)**
+2. **Deploy KERM XMD** from its official page: **[kermhosting.site/bot/kerm-xmd](https://kermhosting.site/bot/kerm-xmd)** — fill in your variables (`SESSION_ID` first) and start your bot.
 
 ### VPS / PC
 
