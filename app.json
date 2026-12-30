@@ -41,7 +41,7 @@
       "required": false
     },
     "MENU": {
-      "description": "Menu theme: 1, 2, 3 (old frames), 4 (KERM XMD), random",
+      "description": "Menu style (frame): 1, 2, 3 (old frames), 4 (KERM XMD), random",
       "value": "1"
     },
     "THUMB_IMAGE": {
@@ -210,6 +210,11 @@
       "description": "Kerm API key (https://kerm-api.vercel.app) for AI/download/search commands. Empty = public free key (50 credits/day).",
       "value": "",
       "required": false
+    },
+    "THEME": {
+      "value": "KERM",
+      "required": false,
+      "description": "Theme pack: KERM, GOJO or ASTA (bot pictures + texts)"
     }
   },
   "formation": {
