@@ -36,7 +36,7 @@
 
 <br/><br/>
 
-<img src="https://profile-counter.glitch.me/KERM-XMD/count.svg" alt="View counter"/><br/>
+<img src="assets/dev-animated.svg" alt="KERM XMD developer" width="720"/><br/>
 <strong>KERM XMD users</strong>
 
 </div>
