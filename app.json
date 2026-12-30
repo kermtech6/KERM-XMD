@@ -41,7 +41,7 @@
       "required": false
     },
     "MENU": {
-      "description": "choose 1, 2, 3",
+      "description": "Menu theme: 1, 2, 3 (old frames), 4 (KERM XMD), random",
       "value": "1"
     },
     "THUMB_IMAGE": {
