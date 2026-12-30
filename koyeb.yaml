@@ -3,8 +3,7 @@
 # "Deploy to Koyeb" button in README.md (it passes these same settings
 # as URL parameters), or recreate them in the Koyeb console / API.
 # Fill SESSION_ID and OWNER_NUMBER in the Koyeb console before deploying;
-# add TURSO_DATABASE_URL + TURSO_AUTH_TOKEN (free at turso.tech) so the
-# WhatsApp session survives restarts -- Koyeb disk is ephemeral.
+# Persistence is built in: no database variables to fill.
 # Do not set PORT manually: Koyeb injects PORT=8000 for the port below.
 name: kerm-xmd
 type: WEB
@@ -29,12 +28,6 @@ env:
     value: "true"
   - key: WAPRESENCE
     value: "available"
-  - key: TURSO_DATABASE_URL
-    value: ""
-  - key: TURSO_AUTH_TOKEN
-    value: ""
-  - key: TURSO_NAMESPACE
-    value: ""
   - key: ANTICALL
     value: "true"
   - key: ANTIDELETE

@@ -141,19 +141,9 @@
       "value": "",
       "required": false
     },
-    "TURSO_DATABASE_URL": {
-      "description": "Turso (libSQL) database URL, libsql://... (optional, durable persistence for session/settings/economy)",
-      "value": "",
-      "required": false
-    },
-    "TURSO_AUTH_TOKEN": {
-      "description": "Turso auth token for TURSO_DATABASE_URL (optional)",
-      "value": "",
-      "required": false
-    },
-    "TURSO_NAMESPACE": {
-      "description": "Optional: unique name if several bots share one Turso database",
-      "value": "",
+    "CAPTION": {
+      "description": "Caption shown under bot media",
+      "value": "`BRAND PRODUCT OF ☞⌜ KG TECH⌝☜`",
       "required": false
     },
     "ANTICALL": {
@@ -182,7 +172,7 @@
       "required": false
     },
     "ANTIDELETE": {
-      "description": "Resend deleted messages to the owner private inbox (true/false). Runtime: .antidelete on|off, persisted in Turso.",
+      "description": "Resend deleted messages to the owner private inbox (true/false). Runtime: .antidelete on|off, persisted.",
       "value": "true",
       "required": false
     },
@@ -197,7 +187,7 @@
       "required": false
     },
     "ANTISPAM": {
-      "description": "Group antispam default (true = warn mode in all groups). Per group: .antispam on|off|warn|kick|delete, persisted in Turso.",
+      "description": "Group antispam default (true = warn mode in all groups). Per group: .antispam on|off|warn|kick|delete, persisted.",
       "value": "false",
       "required": false
     },

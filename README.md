@@ -139,7 +139,7 @@ Open the official session generator and pair your WhatsApp number
 Click the button, fill in your `SESSION_ID` in the form, and deploy.
 The repo `Dockerfile` (Node.js 22 + ffmpeg + webp) is built automatically as a web service.
 
-[![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&builder=dockerfile&dockerfile=Dockerfile&repository=github.com/kermtech6/KERM-XMD&branch=main&name=kerm-xmd&service_type=web&instance_type=free&ports=8000%3Bhttp%3B%2F&env%5BSESSION_ID%5D=&env%5BOWNER_NUMBER%5D=&env%5BSUDO%5D=&env%5BPREFIX%5D=.&env%5BMODE%5D=public&env%5BTURSO_DATABASE_URL%5D=&env%5BTURSO_AUTH_TOKEN%5D=&env%5BTURSO_NAMESPACE%5D=&env%5BANTICALL%5D=true&env%5BANTIDELETE%5D=true&env%5BANTISPAM%5D=false&env%5BIMGBB_API_KEY%5D=&env%5BKERM_API_KEY%5D=)
+[![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&builder=dockerfile&dockerfile=Dockerfile&repository=github.com/kermtech6/KERM-XMD&branch=main&name=kerm-xmd&service_type=web&instance_type=free&ports=8000%3Bhttp%3B%2F&env%5BSESSION_ID%5D=&env%5BOWNER_NUMBER%5D=&env%5BSUDO%5D=&env%5BPREFIX%5D=.&env%5BMODE%5D=public&env%5BANTICALL%5D=true&env%5BANTIDELETE%5D=true&env%5BANTISPAM%5D=false&env%5BIMGBB_API_KEY%5D=&env%5BKERM_API_KEY%5D=)
 
 ### Heroku
 
