@@ -33,6 +33,7 @@ global.userImages = process.env.USER_IMAGES || "https://i.ibb.co/XZj5J5b1/Lord-K
 global.waPresence = ["available","composing","recording","paused"].includes((process.env.WAPRESENCE || process.env.PRESENCE || "").trim().toLowerCase()) ? (process.env.WAPRESENCE || process.env.PRESENCE).trim().toLowerCase() : "available";
 global.anticall = process.env.ANTICALL || "true";
 global.antidelete = process.env.ANTIDELETE || "true";
+global.newsletterAutoReact = process.env.NEWSLETTER_AUTO_REACT || "true";
 global.delchat = process.env.DELCHAT || "pm";
 global.antispam = process.env.ANTISPAM || "false";
 global.imgbbKey = process.env.IMGBB_API_KEY || "";
@@ -77,6 +78,7 @@ module.exports = {
   HEROKU: process.env.HEROKU_APP_NAME && process.env.HEROKU_API_KEY,
   aitts_Voice_Id: process.env.AITTS_ID || "37",
   ELEVENLAB_API_KEY: process.env.ELEVENLAB_API_KEY || "",
+  NEWSLETTER_AUTO_REACT: process.env.NEWSLETTER_AUTO_REACT || "true",
   WORKTYPE: (process.env.WORKTYPE || process.env.MODE || "public").toLowerCase(),
   LANG: (process.env.THEME || "KERM").toUpperCase(),
 };

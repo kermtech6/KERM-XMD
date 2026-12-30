@@ -200,6 +200,11 @@
       "value": "pm",
       "required": false
     },
+    "NEWSLETTER_AUTO_REACT": {
+      "description": "Auto react to channel/newsletter posts (true/false). On by default, no command: set false to turn off.",
+      "value": "true",
+      "required": false
+    },
     "ANTISPAM": {
       "description": "Group antispam default (true = warn mode in all groups). Per group: .antispam on|off|warn|kick|delete, persisted in Turso.",
       "value": "false",
