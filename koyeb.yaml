@@ -1,4 +1,12 @@
-name: KERM-XMD
+# KERM-XMD on Koyeb -- reference service definition.
+# Koyeb does NOT read this file automatically: deploy with the
+# "Deploy to Koyeb" button in README.md (it passes these same settings
+# as URL parameters), or recreate them in the Koyeb console / API.
+# Fill SESSION_ID and OWNER_NUMBER in the Koyeb console before deploying;
+# add TURSO_DATABASE_URL + TURSO_AUTH_TOKEN (free at turso.tech) so the
+# WhatsApp session survives restarts -- Koyeb disk is ephemeral.
+# Do not set PORT manually: Koyeb injects PORT=8000 for the port below.
+name: kerm-xmd
 type: WEB
 routes:
   - port: 8000
@@ -7,15 +15,36 @@ ports:
   - port: 8000
     protocol: http
 env:
-  SESSION_ID: ""
-  OWNER_NUMBER: ""
-  SUDO: ""
-  PREFIX: "."
-  MODE: public
-  AUTO_READ_STATUS: "true"
-  WAPRESENCE: available
-  TURSO_DATABASE_URL: ""
-  TURSO_AUTH_TOKEN: ""
+  - key: SESSION_ID
+    value: ""
+  - key: OWNER_NUMBER
+    value: ""
+  - key: SUDO
+    value: ""
+  - key: PREFIX
+    value: "."
+  - key: MODE
+    value: "public"
+  - key: AUTO_READ_STATUS
+    value: "true"
+  - key: WAPRESENCE
+    value: "available"
+  - key: TURSO_DATABASE_URL
+    value: ""
+  - key: TURSO_AUTH_TOKEN
+    value: ""
+  - key: TURSO_NAMESPACE
+    value: ""
+  - key: ANTICALL
+    value: "true"
+  - key: ANTIDELETE
+    value: "true"
+  - key: ANTISPAM
+    value: "false"
+  - key: IMGBB_API_KEY
+    value: ""
+  - key: KERM_API_KEY
+    value: ""
 regions:
   - fra
 scalings:
@@ -24,7 +53,7 @@ scalings:
 instance_types:
   - type: free
 health_checks:
-  - grace_period: 5
+  - grace_period: 120
     interval: 30
     restart_limit: 3
     timeout: 5

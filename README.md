@@ -68,6 +68,9 @@
 ### ➤ **Deploy on Heroku**  
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new-app?template=https://github.com/kermtech6/KERM-XMD)
 
+### ➤ **Deploy on Koyeb**  
+[![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&builder=dockerfile&dockerfile=Dockerfile&repository=github.com/kermtech6/KERM-XMD&branch=main&name=kerm-xmd&service_type=web&instance_type=free&ports=8000%3Bhttp%3B%2F&env%5BSESSION_ID%5D=&env%5BOWNER_NUMBER%5D=&env%5BSUDO%5D=&env%5BPREFIX%5D=.&env%5BMODE%5D=public&env%5BTURSO_DATABASE_URL%5D=&env%5BTURSO_AUTH_TOKEN%5D=&env%5BTURSO_NAMESPACE%5D=&env%5BANTICALL%5D=true&env%5BANTIDELETE%5D=true&env%5BANTISPAM%5D=false&env%5BIMGBB_API_KEY%5D=&env%5BKERM_API_KEY%5D=)
+
 ### ➤ **Deploy on Replit**  
 [![Deploy on Replit](https://img.shields.io/badge/DEPLOY%20ON%20REPLIT-orange?style=for-the-badge&logo=replit)](https://repl.it/github/kermtech6/KERM-XMD)
 
@@ -107,6 +110,20 @@ back to "waiting for this message" after every restart. Fill
 `SESSION_ID`, `OWNER_NUMBER`, `SUDO` and the Turso variables in the deploy form; do not set
 `PORT`, Heroku provides it. One `web` dyno only.
 
+### ➤ **Deploy on Koyeb**
+Use the Koyeb button above: it builds the repo `Dockerfile`
+(Node.js 22 + ffmpeg + webp) as a `web` service on port 8000.
+Before deploying, fill in the environment variables in the form:
+`SESSION_ID` and `OWNER_NUMBER` (required), `SUDO`, `PREFIX`,
+`MODE`, and `TURSO_DATABASE_URL` + `TURSO_AUTH_TOKEN` (free database
+at turso.tech) -- Turso is required on Koyeb to keep the WhatsApp
+session persistent across restarts, the Koyeb disk is ephemeral.
+Do **not** set `PORT` manually, Koyeb injects it (8000).
+One instance only; if the free instance runs out of memory, switch
+to a bigger instance type in the service settings. `koyeb.yaml` in
+this repo is a reference copy of these settings -- Koyeb does not
+read it automatically, the button passes them as URL parameters.
+
 ### ➤ **Deploy on a VPS**
 Full guide: [`Kerm_xmd/deploy-on-vps`](Kerm_xmd/deploy-on-vps)
 (Ubuntu/Debian, Node.js 22, pm2). Set `SESSION_DIR` to a folder outside
@@ -123,7 +140,6 @@ few minutes.
 
 ### ➤ **Other Deployment Methods**
 - [Railway](https://railway.app/new)  
-- [Koyeb](https://app.koyeb.com/auth/signin)  
 - [Glitch](https://glitch.com/signup)  
 - [Render](https://dashboard.render.com)  
 
