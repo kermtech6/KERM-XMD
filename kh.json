@@ -96,7 +96,7 @@
       "required": true
     },
     "OWNER_NUMBER": {
-      "description": "The phone numbers of the users who you want to be admin for the bot (should be in international format without + and multiple numbers must be separated by a comma \",\")",
+      "description": "REQUIRED. YOUR personal WhatsApp number (the owner), international format e.g. 2376XXXXXXXX. Several numbers separated by commas. Not a name, not only the bot number: without it the owner is muted in private mode, especially in groups.",
       "value": "",
       "required": true
     },

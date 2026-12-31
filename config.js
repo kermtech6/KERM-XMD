@@ -19,9 +19,12 @@ global.groupUrl = process.env.GROUP_URL || "https://chat.whatsapp.com/BUC9w7dkwq
 global.channelUrl = process.env.CHANNEL_URL || "https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12";
 global.website = process.env.GURL || "https://whatsapp.com/channel/0029VbCgEqc0bIdmRMLots12";
 global.THUMB_IMAGE = process.env.THUMB_IMAGE || process.env.IMAGE || "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg";
-global.devs = (process.env.DEVS || "").split(/[,;]+/).map((n) => n.replace(/[^0-9]/g, "")).filter(Boolean).join(",");
-global.sudo = (process.env.SUDO || "").split(/[,;]+/).map((n) => n.replace(/[^0-9]/g, "")).filter(Boolean).join(",");
-global.owner = (process.env.OWNER_NUMBER || "").split(/[,;]+/).map((n) => n.replace(/[^0-9]/g, "")).filter(Boolean).join(",");
+global.devs = require("./lib/kerm-owner").numList(process.env.DEVS || "").join(",");
+global.sudo = require("./lib/kerm-owner").numList(process.env.SUDO || "").join(",");
+// OWNER_NUMBER: any format (+, spaces, dashes, commas, newlines,
+// several numbers, with or without country code). A name parses to
+// empty = only the bot number is creator, owner muted in private mode.
+global.owner = require("./lib/kerm-owner").numList(process.env.OWNER_NUMBER || process.env.OWNER_NUMBERS || "").join(",");
 global.style = process.env.STYLE || "3";
 global.gdbye = process.env.GOODBYE || "true";
 global.wlcm = process.env.WELCOME || "true";
