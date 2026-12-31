@@ -34,7 +34,7 @@ global.disablegroup = String(process.env.DISABLE_GROUPS || "false").toLowerCase(
 global.MsgsInLog = process.env.MSGS_IN_LOG || "false";
 global.userImages = process.env.USER_IMAGES || ""; // empty = theme pack pictures win
 global.waPresence = ["available","composing","recording","paused"].includes((process.env.WAPRESENCE || process.env.PRESENCE || "").trim().toLowerCase()) ? (process.env.WAPRESENCE || process.env.PRESENCE).trim().toLowerCase() : "available";
-global.anticall = process.env.ANTICALL || "true";
+global.anticall = "false"; // off by default, .anticall command only
 global.antidelete = process.env.ANTIDELETE || "true";
 global.newsletterAutoReact = process.env.NEWSLETTER_AUTO_REACT || "true"; // on by default, false to turn off
 global.delchat = process.env.DELCHAT || "pm";
