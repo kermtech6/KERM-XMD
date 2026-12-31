@@ -59,7 +59,7 @@ module.exports = {
   // Menu image, managed here (USER_IMAGES, comma-separated for rotation).
   // This is the image shown above .menu -- not a thumbnail.
   menuImage: process.env.USER_IMAGES || process.env.IMAGE || "",
-  HANDLERS: ["null","none","false"].includes(String(process.env.PREFIX || ".").trim().toLowerCase()) ? "." : (String(process.env.PREFIX || ".").trim() || "."),
+  HANDLERS: String(process.env.PREFIX || ".").trim() || ".", // "null" = no prefix, if really chosen
   BRANCH: process.env.BRANCH || "main",
   VERSION: process.env.VERSION || "2.1.0",
   caption: process.env.CAPTION || "`BRAND PRODUCT OF ☞⌜ KG TECH⌝☜`",
