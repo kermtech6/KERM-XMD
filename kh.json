@@ -21,9 +21,9 @@
       "required": false
     },
     "USER_IMAGES": {
-      "description": "Menu Images",
-      "value": "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg",
-      "required": true
+      "description": "Optional menu images (comma separated). Empty = theme pack pictures (KERM/GOJO/ASTA)",
+      "value": "",
+      "required": false
     },
     "GOODBYE": {
       "description": "put 'false' or 'true' to enable & disable GOODBYE ",
@@ -91,7 +91,7 @@
       "required": false
     },
     "PREFIX": {
-      "description": "Enter your desired prefix for bot. you can set `all | . | .!*`",
+      "description": "Command prefix, e.g. . ! # $ / ? or all",
       "value": ".",
       "required": true
     },
@@ -140,39 +140,9 @@
       "value": "Africa/Douala",
       "required": false
     },
-    "ANTILINK_VALUES": {
-      "description": "Anti-link mode: all, gc, pm or off",
-      "value": "all",
-      "required": false
-    },
     "CAPTION": {
       "description": "Caption shown under bot media",
       "value": "`BRAND PRODUCT OF ☞⌜ KG TECH⌝☜`",
-      "required": false
-    },
-    "ANTICALL": {
-      "description": "Reject incoming WhatsApp calls automatically (true/false). Owner/sudo calls are never rejected. Also changeable with .anticall on/off",
-      "value": "true",
-      "required": false
-    },
-    "ANTICALL_MSG": {
-      "description": "Optional message sent to a rejected caller (max once per hour per caller). Empty = default message",
-      "value": "",
-      "required": false
-    },
-    "ANTICALL_VALUES": {
-      "description": "Which callers anticall rejects: all (default), or country codes / full numbers separated by commas, e.g. 237,91. Owner/sudo are never rejected. Also changeable with .anticall on|<values>",
-      "value": "all",
-      "required": false
-    },
-    "PMPERMIT": {
-      "description": "PM permit: warn/block unapproved private-message senders (true/false). Also changeable with .pmpermit on/off",
-      "value": "false",
-      "required": false
-    },
-    "PMPERMIT_VALUES": {
-      "description": "Which DM senders PM permit applies to: all (default), or country codes / full numbers separated by commas, e.g. 237,91",
-      "value": "all",
       "required": false
     },
     "ANTIDELETE": {
@@ -183,11 +153,6 @@
     "DELCHAT": {
       "description": "Where antidelete sends deleted messages: pm (default, owner private inbox) or chat (back to the original chat).",
       "value": "pm",
-      "required": false
-    },
-    "NEWSLETTER_AUTO_REACT": {
-      "description": "Auto react to channel/newsletter posts (true/false). On by default, no command: set false to turn off.",
-      "value": "true",
       "required": false
     },
     "ANTISPAM": {

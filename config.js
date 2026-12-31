@@ -29,11 +29,11 @@ global.warncount = process.env.WARN_COUNT || 3;
 global.disablepm = String(process.env.DISABLE_PM || "false").toLowerCase();
 global.disablegroup = String(process.env.DISABLE_GROUPS || "false").toLowerCase();
 global.MsgsInLog = process.env.MSGS_IN_LOG || "false";
-global.userImages = process.env.USER_IMAGES || "https://i.ibb.co/XZj5J5b1/Lord-Kerm.jpg";
+global.userImages = process.env.USER_IMAGES || ""; // empty = theme pack pictures win
 global.waPresence = ["available","composing","recording","paused"].includes((process.env.WAPRESENCE || process.env.PRESENCE || "").trim().toLowerCase()) ? (process.env.WAPRESENCE || process.env.PRESENCE).trim().toLowerCase() : "available";
 global.anticall = process.env.ANTICALL || "true";
 global.antidelete = process.env.ANTIDELETE || "true";
-global.newsletterAutoReact = process.env.NEWSLETTER_AUTO_REACT || "true";
+global.newsletterAutoReact = process.env.NEWSLETTER_AUTO_REACT || "false"; // opt-in
 global.delchat = process.env.DELCHAT || "pm";
 global.antispam = process.env.ANTISPAM || "false";
 global.imgbbKey = process.env.IMGBB_API_KEY || "";
@@ -58,8 +58,8 @@ module.exports = {
   menu: process.env.MENU || "1",
   // Menu image, managed here (USER_IMAGES, comma-separated for rotation).
   // This is the image shown above .menu -- not a thumbnail.
-  menuImage: process.env.USER_IMAGES || process.env.IMAGE || global.userImages,
-  HANDLERS: (process.env.PREFIX || ".").trim() || ".",
+  menuImage: process.env.USER_IMAGES || process.env.IMAGE || "",
+  HANDLERS: ["null","none","false"].includes(String(process.env.PREFIX || ".").trim().toLowerCase()) ? "." : (String(process.env.PREFIX || ".").trim() || "."),
   BRANCH: process.env.BRANCH || "main",
   VERSION: process.env.VERSION || "2.1.0",
   caption: process.env.CAPTION || "`BRAND PRODUCT OF ☞⌜ KG TECH⌝☜`",
@@ -78,7 +78,7 @@ module.exports = {
   HEROKU: process.env.HEROKU_APP_NAME && process.env.HEROKU_API_KEY,
   aitts_Voice_Id: process.env.AITTS_ID || "37",
   ELEVENLAB_API_KEY: process.env.ELEVENLAB_API_KEY || "",
-  NEWSLETTER_AUTO_REACT: process.env.NEWSLETTER_AUTO_REACT || "true",
+  NEWSLETTER_AUTO_REACT: process.env.NEWSLETTER_AUTO_REACT || "false",
   WORKTYPE: (process.env.WORKTYPE || process.env.MODE || "public").toLowerCase(),
   LANG: (process.env.THEME || "KERM").toUpperCase(),
 };
