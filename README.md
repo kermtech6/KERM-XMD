@@ -53,6 +53,7 @@
 - [Features](#-features)
 - [Configuration](#-configuration)
 - [Troubleshooting](#-troubleshooting)
+- [Create your own plugin with AI](#-create-your-own-plugin-with-ai)
 - [Community & support](#-community--support)
 
 ---
@@ -237,6 +238,16 @@ Leave every other field in the deploy form at its default value.
 | Update the bot | Simply **restart/redeploy** the service — the latest version loads automatically |
 
 Still stuck? Ask in the official group below. 👇
+
+---
+
+## 🧩 Create your own plugin with AI
+
+Want to build your own KERM XMD plugin? Copy the official AI prompt and send it to your favourite AI — it already knows the KERM XMD codebase, structure and rules:
+
+### 👉 [**AI Plugin Prompt — click here to open it**](PROMPT-PLUGIN.md)
+
+Fill in your plugin idea at the end of the prompt, and the AI will generate a plugin that fits KERM XMD perfectly.
 
 ---
 
