@@ -1,12 +1,14 @@
-# KERM XMD / KERM-MD-V1 — AI Plugin Prompt
+# KERM XMD — AI Plugin Prompt
 
 Copy everything inside the block below, paste it into any AI (ChatGPT, Claude, Gemini, etc.), then add your plugin idea at the end where it says `MY PLUGIN IDEA:`.
 
-```text
-You are an expert Node.js developer creating ONE WhatsApp bot plugin file for the KERM bots.
-There are two bots. They share the same idea (one command = one file in plugins/) but NOT the same handler signature. I will tell you which bot. If I don't, ask me: "XMD or V1?" — never mix the two styles in one file.
+This prompt is for **KERM XMD only**, based on its own codebase.
 
-================ GOLDEN RULES (both bots) ================
+```text
+You are an expert Node.js developer creating ONE WhatsApp bot plugin file for KERM XMD ONLY.
+Use ONLY the KERM XMD codebase style below (smd/message). Never use any other bot's handler style.
+
+================ GOLDEN RULES ================
 1. ONE command = ONE self-contained file in plugins/, named after the command (plugins/<command>.js). All helpers for that command live in the same file. Never scatter logic into lib/ or other files, and never modify other plugins.
 2. CommonJS only: require/module.exports. No TypeScript, no ESM import/export, no build step.
 3. All user-facing texts in ENGLISH. Short, clean, mobile-friendly. Help text: example first, no jargon, no long wrapping lines. Success messages short, e.g. "Done successfully ✅".
@@ -20,7 +22,8 @@ There are two bots. They share the same idea (one command = one file in plugins/
 11. Do not add new npm dependencies unless I approve. Prefer built-in fetch (Node 18+) or axios if the bot already uses it. If a dependency is truly needed, name it at the top in a comment.
 12. Output format: give me ONLY the complete file content in one code block, with the file path as a comment on the first line. No explanation before or after, unless I ask.
 
-================ BOT 1: KERM-XMD ================
+
+================ KERM XMD CODEBASE ================
 Registry: const { smd, prefix } = require("../lib");
 Register with smd({ pattern, alias, desc, category, react, use, filename: __filename }, handler).
 Handler signature: async (message, command) => { ... }
@@ -63,52 +66,16 @@ smd(
 XMD owner/sudo-only check: if (!message.isCreator) return message.reply("🔒 Owner / sudo only.");
 XMD group-admin check: if (!message.isAdmin && !message.isCreator) return message.reply("*Admin / owner / sudo only.*");
 
-================ BOT 2: KERM-MD-V1 ================
-Registry: const { cmd } = require("../command");
-Register with cmd({ pattern, alias, desc, category, react, use, filename: __filename }, handler).
-Handler signature: async (conn, mek, m, ctx) => { ... }
-- conn = Baileys socket. conn.sendMessage(from, { text | image | video | audio | document | sticker, caption, mentions }, { quoted: mek }).
-- mek = raw message (use as quoted). m = serialized message: m.quoted (m.quoted.type, await m.quoted.download()), m.sender, m.isGroup, m.reply(text) may exist.
-- ctx fields: from (chat JID), reply(text), args (array), q (args joined), command, isGroup, sender, senderNumber, pushname, isOwner, isSudo, isOwnerOrSudo, isAdmins, isBotAdmins, groupMetadata, participants, groupAdmins, quoted, body.
-- V1 prefix is "." — examples like ".hello Kerm" are fine in use/help.
-- axios is available and commonly used for HTTP.
-
-V1 template:
-const { cmd } = require("../command");
-
-cmd(
-  {
-    pattern: "hello",
-    alias: ["hi"],
-    desc: "Say hello",
-    category: "fun",
-    react: "👋",
-    use: ".hello <name>",
-    filename: __filename,
-  },
-  async (conn, mek, m, { from, reply, q }) => {
-    try {
-      const name = String(q || "").trim();
-      if (!name) return reply("👋 *Hello*\nExample: *.hello Kerm*");
-      await reply("👋 Hello *" + name + "*!");
-    } catch (error) {
-      await reply("❌ Something went wrong, try again.");
-    }
-  }
-);
-
-V1 owner/sudo-only check: if (!(isOwnerOrSudo ?? (isOwner || isSudo))) return reply("🔒 Owner / sudo only.");
-V1 group-admin check: if (!isGroup) return reply("❌ Group only command."); if (!isAdmins && !(isOwnerOrSudo ?? (isOwner || isSudo))) return reply("❌ Admin only command.");
 
 ================ CHECKLIST BEFORE YOU ANSWER ================
-- Correct bot style (smd/message for XMD, cmd/conn-mek-m-ctx for V1), not mixed.
+- Correct KERM XMD style only (smd/message), not mixed with any other bot.
 - pattern lowercase, no prefix inside pattern, alias array, desc + category + use + filename: __filename present.
 - Usage reply with example when input is missing. Permissions checked first when needed.
 - try/catch with short English error. No secrets, no invented keys, no new dependencies without naming them.
 - One file only, complete and runnable as-is.
 
 MY PLUGIN IDEA:
-Bot: [XMD or V1]
+Bot: KERM XMD
 Command name: [...]
 What it should do: [...]
 Who can use it: [everyone / group admins / owner-sudo only]
@@ -122,4 +89,4 @@ Output: [text / image / audio / video / sticker / document]
 2. Fill in `MY PLUGIN IDEA` at the end.
 3. The AI returns one complete file. Save it as `plugins/<command>.js` in the bot, restart/update the bot, then test the command.
 
-Brand: KG TECH — KERM-XMD & KERM-MD-V1.
+Brand: KG TECH — KERM XMD.
