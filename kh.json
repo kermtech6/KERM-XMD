@@ -21,7 +21,7 @@
       "required": false
     },
     "USER_IMAGES": {
-      "description": "Optional menu images (comma separated). Empty = theme pack pictures (KERM/GOJO/ASTA)",
+      "description": "Optional menu images (comma separated). Empty = theme pack pictures (KERM/GOJO/NARUTO/ROSE)",
       "value": "",
       "required": false
     },
@@ -126,7 +126,7 @@
       "required": false
     },
     "THEME": {
-      "description": "Theme pack: KERM, GOJO or ASTA (bot pictures + texts)",
+      "description": "Theme pack: KERM, GOJO, NARUTO or ROSE (bot pictures + texts)",
       "value": "KERM",
       "required": false
     },
