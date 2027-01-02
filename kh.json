@@ -150,6 +150,11 @@
       "value": "true",
       "required": false
     },
+    "ANTIVV": {
+      "description": "Anti view-once: off (default), chat (resend in chat) or private (bot inbox). Runtime: .antivv on|p|off, persisted in Turso.",
+      "value": "off",
+      "required": false
+    },
     "DELCHAT": {
       "description": "Where antidelete sends deleted messages: pm (default, owner private inbox) or chat (back to the original chat).",
       "value": "pm",
