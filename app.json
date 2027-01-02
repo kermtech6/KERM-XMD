@@ -174,7 +174,7 @@
     "THEME": {
       "value": "KERM",
       "required": false,
-      "description": "Theme pack: KERM, GOJO, NARUTO or ROSE (bot pictures + texts)"
+      "description": "Theme pack, choose one: KERM, GOJO, NARUTO or ROSE 🥀 (bot pictures + texts). Example: ROSE"
     }
   },
   "formation": {
