@@ -249,6 +249,12 @@ Want to build your own KERM XMD plugin? Copy the official AI prompt and send it 
 
 Fill in your plugin idea at the end of the prompt, and the AI will generate a plugin that fits KERM XMD perfectly.
 
+Then install it with **GitHub Gist**:
+
+1. Go to [gist.github.com](https://gist.github.com) and create a **public Gist** named `<command>.js`.
+2. Paste the plugin code the AI gave you into the Gist and copy the Gist link.
+3. On your bot, run (owner / sudo only): `.install <gist link>` Replace `.` with your own prefix if you changed it.
+
 ---
 
 ## 💬 Community & support
