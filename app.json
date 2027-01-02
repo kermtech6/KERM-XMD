@@ -152,7 +152,7 @@
       "required": false
     },
     "ANTIVV": {
-      "description": "Anti view-once: off (default), chat (resend in chat) or private (bot inbox). Runtime: .antivv on|p|off, persisted in Turso.",
+      "description": "Anti view-once: off (default), chat (resend in chat) or private (bot inbox). Runtime: .antivv on|p|off, saved automatically.",
       "value": "off",
       "required": false
     },
